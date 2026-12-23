@@ -1,13 +1,14 @@
 
 
+
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600&family=Cairo:wght@400;500;600;700&display=swap');
 
 :root {
-  --cream: #f8f6f1;
-  --beige: #e9e2d5;
-  --brown: #514337;
-  --gold: #a88a5b;
-  --dark: #28241f;
+  --cream: #f6f3ed;
+  --beige: #e9e3d8;
+  --brown: #242321;
+  --gold: #b99a62;
+  --dark: #242321;
   --white: #ffffff;
 }
 
@@ -46,7 +47,7 @@ img {
   align-items: center;
   gap: 25px;
   background: var(--white);
-  border-bottom: 1px solid #eee9df;
+  border-bottom: 1px solid #e5dccb;
   position: sticky;
   top: 0;
   z-index: 100;
@@ -80,10 +81,16 @@ nav a:hover,
 .lang {
   background: transparent;
   border: 1px solid var(--gold);
-  color: var(--brown);
+  color: var(--dark);
   padding: 7px 15px;
   cursor: pointer;
   font-family: inherit;
+  transition: .3s;
+}
+
+.lang:hover {
+  background: var(--gold);
+  color: white;
 }
 
 .hero {
@@ -92,7 +99,7 @@ nav a:hover,
   align-items: center;
   padding: 80px 9%;
   background:
-    linear-gradient(90deg, rgba(30,25,20,.75), rgba(30,25,20,.15)),
+    linear-gradient(90deg, rgba(20,19,17,.78), rgba(20,19,17,.18)),
     url('hero.jpeg') center/cover;
   color: white;
 }
@@ -177,7 +184,7 @@ body[dir="rtl"] h3 {
 }
 
 .intro-text p {
-  color: #70675d;
+  color: #706b63;
   margin-bottom: 25px;
 }
 
@@ -207,8 +214,9 @@ body[dir="rtl"] h3 {
 
 .card {
   background: white;
-  box-shadow: 0 8px 25px rgba(0,0,0,.05);
+  box-shadow: 0 8px 25px rgba(0,0,0,.07);
   overflow: hidden;
+  border: 1px solid #eee8dd;
 }
 
 .card img {
@@ -245,7 +253,7 @@ body[dir="rtl"] h3 {
 .contact-banner {
   text-align: center;
   padding: 90px 20px;
-  background: var(--brown);
+  background: #242321;
   color: white;
 }
 
@@ -255,18 +263,19 @@ body[dir="rtl"] h3 {
 
 .light-btn {
   background: transparent;
-  border-color: white;
+  border-color: var(--gold);
+  color: var(--gold);
 }
 
 .light-btn:hover {
-  background: white;
-  color: var(--brown);
+  background: var(--gold);
+  color: white;
 }
 
 footer {
   padding: 45px 20px;
   text-align: center;
-  background: #211e1a;
+  background: #171615;
   color: #d7d0c5;
   font-size: 12px;
 }
@@ -289,7 +298,7 @@ footer p {
 [dir="rtl"] .hero {
   text-align: right;
   background:
-    linear-gradient(270deg, rgba(30,25,20,.75), rgba(30,25,20,.15)),
+    linear-gradient(270deg, rgba(20,19,17,.78), rgba(20,19,17,.18)),
     url('hero.jpeg') center/cover;
 }
 
