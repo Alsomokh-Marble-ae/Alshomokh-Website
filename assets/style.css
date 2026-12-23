@@ -1,4 +1,5 @@
 
+
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600&family=Cairo:wght@400;500;600;700&display=swap');
 
 :root {
@@ -92,7 +93,7 @@ nav a:hover,
   padding: 80px 9%;
   background:
     linear-gradient(90deg, rgba(30,25,20,.75), rgba(30,25,20,.15)),
-    url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=90') center/cover;
+    url('hero.jpeg') center/cover;
   color: white;
 }
 
@@ -289,7 +290,7 @@ footer p {
   text-align: right;
   background:
     linear-gradient(270deg, rgba(30,25,20,.75), rgba(30,25,20,.15)),
-    url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=90') center/cover;
+    url('hero.jpeg') center/cover;
 }
 
 @media (max-width: 900px) {
